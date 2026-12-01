@@ -2,7 +2,7 @@
 
 **what is it:** an AI platform built to generate the most viral ideas based on the user’s resources and niche
 
-### Quick Look:
+### Quick Look
 
 **Features:**
 
