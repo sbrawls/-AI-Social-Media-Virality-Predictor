@@ -106,7 +106,7 @@ Abrupt end: As soon as this is delivered, to prevent viewer drop-off, the video 
 <br>
 
 <p align="center">
-  <img src="before.png" alt="Original chatbot interface" width="700">
+  <img src="original.png" alt="Original chatbot interface" width="700">
 </p>
 
 <p align="center">cosmetic/feature changes</p>
