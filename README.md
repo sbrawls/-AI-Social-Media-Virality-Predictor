@@ -1,7 +1,5 @@
 <h1 align="center">Liquid©</h1>
 
-**NEXT ACTION |** Fine tune the AI with your content knowledge
-
 **what is it:** an AI platform built to generate the most viral ideas based on the user’s resources and niche
 
 ### Quick Look:
@@ -12,7 +10,7 @@
 - Input: Niche, Resources, Budget
 - Output: viral ideas
 
-**Backend**
+**Backend:**
 
 - Import videos giving good advice for social media
 - Import personal experience with social media
